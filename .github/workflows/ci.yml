@@ -11,7 +11,7 @@ permissions:
   contents: read
 
 env:
-  APP_NAME: peisar-sass
+  APP_NAME: peisar-utils
   RUST_BACKTRACE: 1
   MACOSX_DEPLOYMENT_TARGET: "10.13"
 
