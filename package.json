@@ -1,0 +1,36 @@
+{
+  "name": "peisar-utils",
+  "version": "1.0.0",
+  "description": "Utilities for Peisar SSG",
+  "keywords": [
+    "peisar"
+  ],
+  "files": [
+    "README.md",
+    "LICENSE",
+    "index.js",
+    "index.d.ts"
+  ],
+  "main": "index.js",
+  "types": "index.d.ts",
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "test": "bash scripts/test.sh",
+    "npm:dir": "napi create-npm-dirs --config-path napi.config.json"
+  },
+  "devDependencies": {
+    "@emnapi/core": "2.0.0-beta.5",
+    "@emnapi/runtime": "2.0.0-beta.5",
+    "@napi-rs/cli": "^3.9.1",
+    "emnapi": "2.0.0-beta.5",
+    "oxfmt": "^0.76.0",
+    "oxlint": "^1.91.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/phothinmg/peisar-utils.git"
+  }
+}
