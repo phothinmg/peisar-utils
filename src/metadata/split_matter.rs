@@ -1,13 +1,13 @@
 use napi_derive::napi;
 
-#[napi(object)]
+#[napi(object, namespace = "metadata")]
 pub struct SplitTemplateResult {
     pub front_matter: Option<String>,
     pub body: String,
 }
 /// Extracts the raw front matter (including opening and closing `---`) and the remaining body.
 /// Returns `(Some(front_matter), body)` if valid delimiters exist, or `(None, source)` otherwise.
-#[napi]
+#[napi(namespace = "metadata")]
 pub fn split_matter(source: String) -> SplitTemplateResult {
     let (fm, body) = split_front_matter_helper(&source);
     SplitTemplateResult {

@@ -20,7 +20,7 @@ use notify_debouncer_full::{DebounceEventResult, Debouncer, RecommendedCache, ne
 /// A filesystem change reported to the JavaScript callback.
 pub struct WatchEvent {
     /// Change type: `"create"`, `"modify"`, or `"remove"`.
-    #[napi(ts_type = "'create' | 'modify' | 'remove'")]
+    #[napi(ts_type = "'create' | 'modify' | 'remove'", namespace = "watch")]
     pub kind: String,
     /// Path associated with the change.
     pub path: String,

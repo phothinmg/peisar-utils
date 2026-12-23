@@ -1,10 +1,16 @@
 {
   "name": "peisar-utils",
   "version": "1.0.1",
+  "gitHead": "cad5a40d36def123efef6792cbfaaa8796b0c58e",
   "description": "Utilities for Peisar SSG",
   "keywords": [
     "peisar"
   ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/phothinmg/peisar-utils.git"
+  },
   "files": [
     "README.md",
     "LICENSE",
@@ -27,10 +33,5 @@
     "emnapi": "2.0.0-beta.5",
     "oxfmt": "^0.76.0",
     "oxlint": "^1.91.0"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/phothinmg/peisar-utils.git"
-  },
-  "license": "Apache-2.0"
+  }
 }
