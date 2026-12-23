@@ -47,9 +47,6 @@ jobs:
             target: x86_64-pc-windows-msvc
           - host: windows-latest
             target: aarch64-pc-windows-msvc
-          - host: ubuntu-latest
-            target: wasm32-wasip1-threads
-            rustflags: --cfg tokio_unstable
 
     name: Build ${{ matrix.settings.target }}
     runs-on: ${{ matrix.settings.host }}
@@ -86,15 +83,8 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: peisar-${{ matrix.settings.target }}
-          path: |
-            ${{ env.APP_NAME }}.*.node
-            ${{ env.APP_NAME }}.*.wasm
-            ${{ env.APP_NAME }}.wasi.cjs
-            ${{ env.APP_NAME }}.wasi.d.cts
-            ${{ env.APP_NAME }}.wasi.mjs
-            ${{ env.APP_NAME }}.wasi-browser.js
-            wasi-worker.mjs
-            wasi-worker-browser.mjs
+          path: ${{ env.APP_NAME }}.*.node
+          
           if-no-files-found: error
 
   # ── Publish

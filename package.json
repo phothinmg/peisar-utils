@@ -27,10 +27,10 @@
     "npm:dir": "napi create-npm-dirs --config-path napi.config.json"
   },
   "devDependencies": {
-    "@emnapi/core": "2.0.0-beta.5",
-    "@emnapi/runtime": "2.0.0-beta.5",
-    "@napi-rs/cli": "^3.9.1",
-    "emnapi": "2.0.0-beta.5",
+    "@emnapi/core": "^1.11.3",
+    "@emnapi/runtime": "^1.11.3",
+    "@napi-rs/cli": "^3.12.0",
+    "emnapi": "^1.11.3",
     "oxfmt": "^0.76.0",
     "oxlint": "^1.91.0"
   }
